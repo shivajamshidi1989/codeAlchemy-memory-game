@@ -1,3 +1,5 @@
+//Database setup for the memory game
+
 const sqlite3 = require("sqlite3").verbose();
 
 // Creates (or opens) a local database file

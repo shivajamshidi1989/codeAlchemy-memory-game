@@ -1,3 +1,4 @@
+// game-page.js --- IGNORE ---
 // 1. DOM Elements (matching your game-page.html)
 const board = document.getElementById("game-board");
 const counterEl = document.getElementById("counter");
