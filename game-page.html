@@ -1,0 +1,43 @@
+// game-page.html --- IGNORE ---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Orbit — Memory Game</title>
+    <link rel="stylesheet" href="game-page.css" />
+    <script src="game-page.js" defer></script>
+  </head>
+  <body>
+    <main class="game">
+      <h1 class="game-title">Memory Game</h1>
+
+      <header class="game-header">
+        <div class="stat">
+          <span class="stat-label">Reveals</span>
+          <strong id="counter">00</strong>
+        </div>
+
+        <div class="level">
+          <span class="level-label">Level</span>
+          <strong>1</strong>
+        </div>
+
+        <div class="stat">
+          <span class="stat-label">Timer</span>
+          <strong id="timer">00:00</strong>
+        </div>
+      </header>
+
+      <section class="board-panel" aria-label="Memory card board">
+        <div id="game-board" class="game-board"></div>
+      </section>
+
+      <footer class="game-footer">
+        <p id="message" aria-live="polite">Pick any card to start.</p>
+
+        <button id="restart" class="restart" type="button">↻ Restart</button>
+      </footer>
+    </main>
+  </body>
+</html>
